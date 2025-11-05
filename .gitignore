@@ -1,0 +1,28 @@
+# Dependências
+node_modules/
+
+# Build/compilação
+.dist/
+dist/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ambiente
+.env
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Cache do Node
+.npm
+.eslintcache
+
+# Coverage de testes
+coverage/
+.nyc_output/
